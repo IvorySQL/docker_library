@@ -1,7 +1,13 @@
+#
+# NOTE: THIS FILE IS GENERATED VIA "apply-cluster-templates.sh"
+#
+# PLEASE DO NOT EDIT IT DIRECTLY.
+#
+
 FROM redhat/ubi8:latest as builder
 
-ARG MAJOR_VERSION="5"
-ARG FULL_VERSION="5.6"
+ARG MAJOR_VERSION="6"
+ARG FULL_VERSION="6.0"
 
 # explicitly set user/group IDs
 RUN groupadd -g 1000 ivorysql; \
@@ -70,8 +76,8 @@ RUN mkdir -p /usr/src/ivorysql; \
 
 FROM redhat/ubi8:latest
 
-ARG MAJOR_VERSION="5"
-ARG FULL_VERSION="5.6"
+ARG MAJOR_VERSION="6"
+ARG FULL_VERSION="6.0"
 
 RUN groupadd -g 1000 ivorysql; \
                 useradd -u 1000 -g ivorysql -d /var/local/ivorysql -s /bin/sh ivorysql;

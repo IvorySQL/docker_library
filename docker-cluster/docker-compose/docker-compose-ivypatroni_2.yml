@@ -1,6 +1,12 @@
+#
+# NOTE: THIS FILE IS GENERATED VIA "apply-cluster-templates.sh"
+#
+# PLEASE DO NOT EDIT IT DIRECTLY.
+#
+
 services:
     ivypatroni2:
-        image: ivorysql/docker-compose-ha-cluster:5.6-4.0.6-ubi8
+        image: ivorysql/docker-compose-ha-cluster:6.0-4.0.6-ubi8
         restart: always
         container_name: ivyhac2
         user: "ivorysql"
@@ -13,5 +19,5 @@ services:
             IVORYSQL_HOST: <cluster2_ip>
         network_mode: host
         volumes:
-          - /home/ivorysql/patroni:/var/local/ivorysql/ivorysql-5/patroni/
-          - /home/ivorysql/ivydata:/var/local/ivorysql/ivorysql-5/data/
+          - /home/ivorysql/patroni:/var/local/ivorysql/ivorysql-6/patroni/
+          - /home/ivorysql/ivydata:/var/local/ivorysql/ivorysql-6/data/

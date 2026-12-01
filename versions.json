@@ -101,6 +101,40 @@
     ],
     "version": "5.6"
   },
+  "6": {
+    "ubi8": {
+      "arches": [
+        "amd64"
+      ],
+      "version": "6.0"
+    },
+    "redhat": "ubi8",
+    "debian": [
+      "bookworm",
+      "trixie"
+    ],
+    "bookworm": {
+      "arches": [
+        "amd64",
+        "arm64v8"
+      ],
+      "version": "6.0"
+    },
+    "trixie": {
+      "arches": [
+        "amd64",
+        "arm64v8"
+      ],
+      "version": "6.0"
+    },
+    "major": 6,
+    "variants": [
+      "ubi8",
+      "bookworm",
+      "trixie"
+    ],
+    "version": "6.0"
+  },
   "1": {
     "debian": "trixie",
     "trixie": {
