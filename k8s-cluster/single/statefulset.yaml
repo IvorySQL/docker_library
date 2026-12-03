@@ -1,3 +1,9 @@
+#
+# NOTE: THIS FILE IS GENERATED VIA "apply-cluster-templates.sh"
+#
+# PLEASE DO NOT EDIT IT DIRECTLY.
+#
+
 apiVersion: v1
 kind: Service
 metadata:
@@ -38,7 +44,7 @@ spec:
     spec:
       containers:
       - name: ivorysql
-        image: ivorysql/ivorysql:5.6-ubi8
+        image: ivorysql/ivorysql:6.0-ubi8
         imagePullPolicy: IfNotPresent        
         readinessProbe:
           exec:
@@ -55,7 +61,7 @@ spec:
         - containerPort: 1521
           protocol: TCP
         volumeMounts:
-        - mountPath: /var/local/ivorysql/ivorysql-5/data
+        - mountPath: /var/local/ivorysql/ivorysql-6/data
           name: pgdata
         env:
         - name: IVORYSQL_PASSWORD

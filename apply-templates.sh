@@ -64,3 +64,6 @@ for version; do
 		} > "$dir/Dockerfile"
 	done
 done
+
+echo 'processing cluster templates ...'
+bash ./apply-cluster-templates.sh

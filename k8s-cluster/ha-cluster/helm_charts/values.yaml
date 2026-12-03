@@ -1,3 +1,9 @@
+#
+# NOTE: THIS FILE IS GENERATED VIA "apply-cluster-templates.sh"
+#
+# PLEASE DO NOT EDIT IT DIRECTLY.
+#
+
 # Default values for ivorysql-patroni-hac.
 # This is a YAML-formatted file.
 # Declare variables to be passed into your templates.
@@ -16,14 +22,14 @@ applicationName: ivyhac
 serviceConfigName: ivorysql-patroni-hac-config
 databaseServiceName: ivorysql-patroni-hac
 ivyHacReplicaServiceName: ivorysql-patroni-hac-repl
-majorVersion: 5
+majorVersion: 6
 compatibleMode: oracle
 
 image:
   repository: ivorysql/k8s-ha-cluster
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "5.6-4.0.6-ubi8"
+  tag: "6.0-4.0.6-ubi8"
 
 imagePullSecrets: []
 nameOverride: ""
