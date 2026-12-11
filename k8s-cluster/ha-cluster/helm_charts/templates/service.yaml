@@ -22,7 +22,7 @@ metadata:
     application: {{ .Values.applicationName }}
     cluster-name: {{ .Values.clusterName }}
 spec:
-  type: NodePort
+  type: {{ .Values.service.db.type }}
   selector:
     application: {{ .Values.applicationName }}
     cluster-name: {{ .Values.clusterName }}
@@ -49,7 +49,7 @@ metadata:
     cluster-name: {{ .Values.clusterName }}
     role: replica
 spec:
-  type: NodePort
+  type: {{ .Values.service.db.type }}
   selector:
     application: {{ .Values.applicationName }}
     cluster-name: {{ .Values.clusterName }}
